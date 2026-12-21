@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+  const path = location.pathname;
+  const query = location.search;
+  const base = path.replace(/\/admin(?:\/.*)?$/, "");
+  const route = path.slice(base.length) || "/admin";
+  location.replace(`${base}/?/${encodeURIComponent(route + query)}`);
+</script>
+<title>REZZX MODS</title></head><body></body></html>
